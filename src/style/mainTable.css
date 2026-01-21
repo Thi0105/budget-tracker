@@ -1,0 +1,78 @@
+.table {
+    display: flex;
+    justify-content: center;
+    width: 20rem;
+    background-color: rgb(222, 245, 220);
+    border: 1px solid;
+    border-radius: 1rem;
+}
+
+.table.fixed {
+    background-color: #e0e0d5;
+}
+
+.table.variable {
+    background-color: #d1bfb9;
+}
+
+.tables {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.tables > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.row-header {
+    border-collapse: collapse;
+    width: 90%;
+    overflow: hidden;
+    padding: 1rem;
+}
+
+.description {
+    text-align: left;
+    padding-left: 1rem;
+}
+
+.table-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    font-size: 1.4rem;
+}
+
+.table-title > p {
+    padding: 0 0.35rem;
+}
+
+.row {
+    border-top: 1px solid rgb(144, 27, 27);
+    height: 3.3rem;
+}
+
+.row-title {
+    height: 3.3rem;
+}
+.row th {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+@media (min-width: 768px) {
+    .tables {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .tables > div {
+        width: 48%;
+    }
+}
